@@ -20,7 +20,12 @@ body{
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.5;
 }
-
+#p1{
+    font-size: 1.1rem;
+    font-weight: 300;
+    padding: 8px;
+    text-wrap: balance;
+}
 nav{
     background: rgba(17, 24, 39, 0.7);
     backdrop-filter: blur(8px);
@@ -91,6 +96,12 @@ header a{
     font-size: 2.25rem;
     font-weight: bold;
 }
+#Glance-p{
+  font-weight: 500;
+  line-height: 1.6;
+  padding: 5px;
+  text-wrap: balance;
+}
 #myButton{
 /* From https://css.glass */
 border-radius: 16px;
@@ -99,7 +110,7 @@ backdrop-filter: blur(4.8px);
 -webkit-backdrop-filter: blur(4.8px);
 border: 1px solid rgba(255, 255, 255, 0.39);
  background-image: linear-gradient(135deg, #7f00ff, #ff007f);
-
+color: white;
 font-weight: 600;
 cursor: pointer;
 padding: 14px;
@@ -154,7 +165,7 @@ display: block;
     font-size:15px;
 }
 #Hero p{
-    font-size: 12px;
+    font-size: 16px;
 }
 #myH1{
     padding: 20px;
@@ -244,40 +255,42 @@ footer a:hover{
 /*Projectssss ko part haru*/
 
 #myParagraph{
-    padding: 2px 30px;
-    padding-bottom: 50px;
-    text-wrap: balance;
+  font-size: 1.2rem;
+  font-weight: 300;
+  padding: 2px 30px;
+  padding-bottom: 50px;
+  text-wrap: balance;
 }
 .Project-Container{
-   display: flex;
-   text-wrap: balance;
-   align-items: center;
-   gap: 40px;
-   margin-bottom: 60px;
-   padding: 20px;
+  display: flex;
+  text-wrap: balance;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 60px;
+  padding: 20px;
 }
 
 .Project-Container:nth-child(even){
-    flex-direction: row-reverse;
+  flex-direction: row-reverse;
 }
 
 .Project-img img{
-    width: 100%;
-    height: auto;
-    border-radius: 12px;
-    border: 1px solid rgba(255, 255, 255, 0.1);
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .Project-info, .Project-img{
-    flex: 1;
+  flex: 1;
 }
 .Project-info h2{
-    font-size: 2.15rem;
-    font-weight: bold;
+  font-size: 2.15rem;
+  font-weight: bold;
 }
 .Project-info p{
-    font-size: 16px;
-    font-style: italic;
+  font-size: 16px;
+  font-style: italic;
 }
 /* Stack project cards vertically on mobile screens */
 @media (max-width: 768px) {
@@ -292,15 +305,15 @@ footer a:hover{
   }
 }
 .Project-Container a{
-    display: inline-block;
-    text-decoration: none;
-    color: white;
-    transition: transform 0.3s ease-in-out;
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  transition: transform 0.3s ease-in-out;
 }
 .Project-Container a:hover{
-    color: #D946EF;
-    transform: translateY(-3px) scale(1.05);
-    filter: drop-shadow(0 0 8px rgba(189, 26, 181, 0.6));
+  color: #D946EF;
+  transform: translateY(-3px) scale(1.05);
+  filter: drop-shadow(0 0 8px rgba(189, 26, 181, 0.6));
 }
 
 
