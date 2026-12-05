@@ -21,4 +21,3 @@ UpBtn.addEventListener("click", () => {
     behavior: "smooth",
    });
 });
-
